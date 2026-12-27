@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jai Ganesh J — Computer Science Engineer | Full-Stack Developer | AI &amp; ML Enthusiast</title>
+    <meta
+      name="description"
+      content="Portfolio of Jai Ganesh J, a Computer Science and Engineering student with practical Full-Stack Development experience and an active AI & Machine Learning internship at Techno Versatile."
+    />
+    <meta
+      name="keywords"
+      content="Jai Ganesh J, Full-Stack Developer, Computer Science Engineer, React.js, Node.js, Python, Machine Learning, Portfolio, Anna University"
+    />
+    <meta name="author" content="Jai Ganesh J" />
+    <meta name="theme-color" content="#090d16" />
+
+    <!-- Open Graph / Social Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Jai Ganesh J — Full-Stack Developer &amp; AI/ML Enthusiast" />
+    <meta
+      property="og:description"
+      content="Computer Science Engineer building web applications with React.js and Node.js, currently expanding into Artificial Intelligence and Machine Learning at Techno Versatile."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Jai Ganesh J — Developer Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Full-Stack Development, Data Analysis, and Machine Learning portfolio of Jai Ganesh J."
+    />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Google Fonts: Space Grotesk, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme flash before React hydrates -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          if (saved === 'light' || saved === 'dark') {
+            document.documentElement.setAttribute('data-theme', saved);
+          } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+            document.documentElement.setAttribute('data-theme', 'light');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
